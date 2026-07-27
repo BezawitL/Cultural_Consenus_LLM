@@ -1,0 +1,4 @@
+# Model outputs and traces
+LTRM/*.nc
+validation/*.nc
+all_results.rds
